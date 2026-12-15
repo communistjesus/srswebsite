@@ -9,6 +9,12 @@ build_search_index = true
 
 generate_feeds = true
 
+taxonomies = [
+    { name = "Topic", feed = false},
+    { name = "ArticleType", feed = false},
+]
+taxonomy_root = "perspectives"
+
 [markdown]
 
 [markdown.highlighting]

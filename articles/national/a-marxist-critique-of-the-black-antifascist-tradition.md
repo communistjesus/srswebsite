@@ -2,6 +2,9 @@
 title= "A Marxist Critique of The Black Antifascist Tradition"
 date = 2024-06-13
 authors = ["Steve Leigh"]
+[taxonomies]
+ArticleType=["Book Review"]
+Topic=["Racism"]
 [extra]
 image = "bantifa.jpg"
 image_alt = "A painting depicting an uprising"
